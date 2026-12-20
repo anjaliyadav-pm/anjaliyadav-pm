@@ -31,7 +31,7 @@ I focus on three core product questions:
 
 | # | Project | Live Interactive App | CI Status |
 | :- | :--- | :--- | :-: |
-| 1 | **[ERPBench — Enterprise ERP Copilot Eval Gate](https://github.com/anjaliyadav-pm/erp-copilot-eval-gate)** (v2.0.0) — 50-scenario EN/DE ERP benchmark (FI/MM/SD/EWM/Cross-Functional), rules-only baseline, pluggable Gemini/Ollama/OpenAI runner & failure analysis | [Launch Benchmark ↗](https://anjaliyadav-pm.github.io/erp-copilot-eval-gate/) | [![CI](https://github.com/anjaliyadav-pm/erp-copilot-eval-gate/actions/workflows/erp-eval-gate.yml/badge.svg)](https://github.com/anjaliyadav-pm/erp-copilot-eval-gate/actions/workflows/erp-eval-gate.yml) |
+| 1 | **[Bilingual ERP Agent Reliability Lab — Enterprise ERP Copilot Eval Gate](https://github.com/anjaliyadav-pm/erp-copilot-eval-gate)** (v2.0.0) — 50-scenario EN/DE ERP benchmark (FI/MM/SD/EWM/Cross-Functional), rules-only baseline, pluggable Gemini/Ollama/OpenAI runner & failure analysis | [Launch Benchmark ↗](https://anjaliyadav-pm.github.io/erp-copilot-eval-gate/) | [![CI](https://github.com/anjaliyadav-pm/erp-copilot-eval-gate/actions/workflows/erp-eval-gate.yml/badge.svg)](https://github.com/anjaliyadav-pm/erp-copilot-eval-gate/actions/workflows/erp-eval-gate.yml) |
 | 2 | **[ERP Agent Governance, SoD & MCP Control Plane](https://github.com/anjaliyadav-pm/erp-agent-sod-mcp-sandbox)** (v2.0.0) — Runnable JSON-RPC 2.0 MCP server, visual admin policy configurator, SoD conflict blocker, emergency kill-switch & SHA-256 audit log | [Launch Control Plane ↗](https://anjaliyadav-pm.github.io/erp-agent-sod-mcp-sandbox/) | [![CI](https://github.com/anjaliyadav-pm/erp-agent-sod-mcp-sandbox/actions/workflows/mcp-sod-gate.yml/badge.svg)](https://github.com/anjaliyadav-pm/erp-agent-sod-mcp-sandbox/actions/workflows/mcp-sod-gate.yml) |
 | 3 | **[DecisionLab — Human–AI Decision Intelligence Lab](https://github.com/anjaliyadav-pm/human-ai-decision-lab)** (v1.0.0) — 6-condition banking decision experiment testing AI overreliance, cognitive load & accountability calibration | [Launch Experiment ↗](https://anjaliyadav-pm.github.io/human-ai-decision-lab/) | [![CI](https://github.com/anjaliyadav-pm/human-ai-decision-lab/actions/workflows/decisionlab-ci.yml/badge.svg)](https://github.com/anjaliyadav-pm/human-ai-decision-lab/actions/workflows/decisionlab-ci.yml) |
 | 4 | **[SettlementIQ — Post-Trade AI Operations Workbench](https://github.com/anjaliyadav-pm/posttrade-ai-reconciler)** (v2.0.0) — Manual vs. Rules vs. AI-Assisted post-trade experiment with T+1 volume stress-testing & CSDR/DORA control mapping | [Launch Workbench ↗](https://anjaliyadav-pm.github.io/posttrade-ai-reconciler/) | [![CI](https://github.com/anjaliyadav-pm/posttrade-ai-reconciler/actions/workflows/posttrade-ci.yml/badge.svg)](https://github.com/anjaliyadav-pm/posttrade-ai-reconciler/actions/workflows/posttrade-ci.yml) |
@@ -51,7 +51,7 @@ flowchart TD
     A --> D["Financial Infrastructure"]
     B --> E["BMAD & SDD ERP Blueprint"]
     B --> F["ERP Agent Governance & MCP"]
-    C --> G["ERPBench (EN/DE Evals)"]
+    C --> G["Bilingual ERP Agent Reliability Lab (EN/DE Evals)"]
     C --> H["DecisionLab (Human–AI)"]
     C --> I["Enterprise AI ROI Studio"]
     D --> J["SettlementIQ (Post-Trade)"]
